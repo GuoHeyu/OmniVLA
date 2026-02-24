@@ -1,8 +1,8 @@
 
 <h1 align="center"><span
-    style="font-family: 'Courier New', Courier, monospace; font-size: 115%;"><span style="font-size: 130%;">O</span>mniVLA</span>:<br><span
+    style="font-family: 'Courier New', Courier, monospace; font-size: 115%;"><span style="font-size: 130%;">[ICRA26] O</span>mniVLA</span>:<br><span
     style="font-size:2.22rem;">
-    Unified Multi-Sensor Perception for Beyond-RGB Robotic Manipulation
+    Physically-Grounded Multimodal VLA with Unified Multi-Sensor Perception for Robotic Manipulation
     </span></h1>
 
 <p align="center">
