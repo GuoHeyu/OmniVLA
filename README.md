@@ -7,7 +7,7 @@
 
 <p align="center">
     <a href="https://arxiv.org/abs/2511.01210"><img src='https://img.shields.io/badge/arXiv-Paper-red?logo=arxiv&logoColor=white' alt='arXiv'></a>
-    <a href='LICENSE'><img src='https://img.shields.io/badge/License-MIT-orange' alt='License'></a>
+    <a href='LICENSE'><img src='https://img.shields.io/badge/License-Apache-orange' alt='License'></a>
 </p>
 
 <p align="center"><img src="assets/intro-sensor-motiv-old.png" width="100%" alt="OmniVLA Teaser"></p>
